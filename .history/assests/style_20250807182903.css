@@ -1,0 +1,13 @@
+
+.main{
+   display: grid;
+  grid-template-columns: auto auto;
+    justify-content: center;
+    padding: 100px;
+}
+#img1{
+    width:200px;
+}
+#logo{
+    width:100px
+}

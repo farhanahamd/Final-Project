@@ -1,0 +1,11 @@
+*{
+    /* width: 100%; */
+   height: auto;
+}
+.main{
+   display: grid;
+  grid-template-columns: auto auto;
+}
+#img1{
+    width:30px;
+}

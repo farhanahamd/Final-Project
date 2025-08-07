@@ -1,0 +1,30 @@
+
+
+
+.main{
+    width: 100%;
+   display: grid;
+  grid-template-columns: auto auto;
+    justify-content: center;
+    padding: 130px;
+    gap: 40px;
+
+}
+.img1{
+    width:270px;
+}
+#logo{
+    width:100px
+}
+#l-btn{
+    width: 364;
+height: 277;
+top: 245px;
+left: 159px;
+border-radius: 16px;
+ background: linear-gradient(99.78deg, #0C6EB7 -5.85%, #19A09E 109.55%);
+cursor: pointer;
+}
+h3{
+    text-align: center;
+}

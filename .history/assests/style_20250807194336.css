@@ -1,0 +1,63 @@
+
+
+
+.main{
+    width: 100%;
+   display: grid;
+  grid-template-columns: auto auto;
+    justify-content: center;
+    padding: 130px;
+    gap: 40px;
+
+}
+.img1{
+    width:270px;
+}
+#logo{
+    width:100px
+}
+#l-btn{
+    width: 93px;
+height: 30px;
+top: 245px;
+left: 159px;
+border-radius: 16px;
+ background: linear-gradient(99.78deg, #0C6EB7 -5.85%, #19A09E 109.55%);
+cursor: pointer;
+margin-left: 108px;
+}
+h3{
+    text-align: center;
+}
+/* input{
+    width: 320px;
+height: 40px;
+top: 324px;
+left: 159px;
+background: #19A09E14;
+border-radius: 16px;
+
+} */
+
+
+.input-container {
+  position: relative;
+  width: 250px; /* adjust based on your layout */
+}
+
+.input-container .icon {
+  position: absolute;
+  /* top: 50%; */
+  /* left: 10px; */
+  transform: translateY(-50%);
+  color: #999;
+  pointer-events: none;
+}
+
+.input-container input {
+  width: 100%;
+  /* padding: 10px 10px 10px 35px; left padding for icon space */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}

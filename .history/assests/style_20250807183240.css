@@ -1,0 +1,22 @@
+
+.main{
+   display: grid;
+  grid-template-columns: auto auto;
+    justify-content: center;
+    padding: 100px;
+    gap: 40px;
+}
+#img1{
+    width:200px;
+}
+#logo{
+    width:100px
+}
+#l-btn{
+    width: 364;
+height: 277;
+top: 245px;
+left: 159px;
+border-radius: 10px;
+
+}
